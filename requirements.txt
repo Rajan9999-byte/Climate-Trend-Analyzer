@@ -1,0 +1,23 @@
+# ─── Core Python ──────────────────────────────────────────
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.0
+
+# ─── Machine Learning ────────────────────────────────────
+scikit-learn==1.4.2
+
+# ─── Time-series & Forecasting ───────────────────────────
+statsmodels==0.14.2
+
+# ─── Visualisation ───────────────────────────────────────
+matplotlib==3.8.4
+seaborn==0.13.2
+plotly==5.22.0
+
+# ─── Dashboard ───────────────────────────────────────────
+streamlit==1.35.0
+
+# ─── Utilities ───────────────────────────────────────────
+python-dateutil==2.9.0
+pytz==2024.1
+openpyxl==3.1.2
